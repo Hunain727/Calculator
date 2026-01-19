@@ -1,3 +1,3 @@
-calculator-hunain.netlify.app
 # Calculator
 Assingment 21
+https://calculator-hunain.netlify.app/
